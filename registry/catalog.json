@@ -7,7 +7,7 @@
       "id": "accessibility-engineering",
       "name": "accessibility-engineering",
       "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
-      "description_vi": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
+      "description_vi": "Kiểm tra và khắc phục lỗi khả năng tiếp cận của giao diện hiện có theo WCAG 2.2 AA. Dùng để đánh giá trang hoặc thành phần giao diện, kiểm tra bằng axe-core hoặc pa11y, phân loại lỗi, kiểm tra thao tác bàn phím, trình đọc màn hình và độ tương phản trước khi phát hành.",
       "hybrid": {
         "schemaVersion": 1,
         "name": "accessibility-engineering",
@@ -23,7 +23,7 @@
           "vi"
         ],
         "vietnamese": {
-          "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
+          "description": "Kiểm tra và khắc phục lỗi khả năng tiếp cận của giao diện hiện có theo WCAG 2.2 AA. Dùng để đánh giá trang hoặc thành phần giao diện, kiểm tra bằng axe-core hoặc pa11y, phân loại lỗi, kiểm tra thao tác bàn phím, trình đọc màn hình và độ tương phản trước khi phát hành.",
           "aliases": [
             "Kiểm toán khả năng truy cập",
             "WCAG 2.2 AA"
@@ -260,12 +260,12 @@
           "scripts/audit-a11y.sh"
         ]
       },
-      "checksum": "9fa75a82bedfaf7bc68eba1340e02aa036f688f549e1471b3113b5214322778f",
+      "checksum": "d0a3c1632371357c34ffc5dd19bd7cb21bf82855a9bfb1e5a8aacb9f285ce7d0",
       "file_hashes": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "75890ff5b6ec110606d023905a2905294b5fd87de60ae7b5f675099ee24dcebe",
-        "manifest.json": "3fd11c7d1e19c75c92e705a8d3540929ea63af80078e8e8fab5ae023620b360e",
-        "references/guide.vi.md": "3872c54950ea8ee66181bfa0802d3f442e82331cbb504b793eef1efbb4e2e2d8",
+        "manifest.json": "2ddce44adc188abd1546a13e672228c3636e464585c7845b69bd27bf6741c53b",
+        "references/guide.vi.md": "225198923441cd1fe62136527c4f7397458cfdca091ff99439ac067ec6b865db",
         "references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
         "scripts/audit-a11y.sh": "cee1d6a07eba48006da838edbda72d0682aa688616ec9bb61d5555ba5ac811e0"
       },

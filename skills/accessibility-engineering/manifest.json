@@ -13,7 +13,7 @@
     "vi"
   ],
   "vietnamese": {
-    "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
+    "description": "Kiểm tra và khắc phục lỗi khả năng tiếp cận của giao diện hiện có theo WCAG 2.2 AA. Dùng để đánh giá trang hoặc thành phần giao diện, kiểm tra bằng axe-core hoặc pa11y, phân loại lỗi, kiểm tra thao tác bàn phím, trình đọc màn hình và độ tương phản trước khi phát hành.",
     "aliases": [
       "Kiểm toán khả năng truy cập",
       "WCAG 2.2 AA"
