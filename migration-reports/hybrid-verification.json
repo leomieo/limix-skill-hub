@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T01:55:37.355Z",
+  "checkedAt": "2026-11-28T15:58:45.178Z",
   "scope": "Static integrity and provenance only; no downloaded scripts executed.",
   "results": [
     {
@@ -145,34 +145,6 @@
       "license": "MIT"
     },
     {
-      "id": "antialgorithm",
-      "verified": true,
-      "origin": "upstream",
-      "files": 9,
-      "commit": "a6392c0d35382cd8fe0676668e2c7b2de4ec9269",
-      "security": "quarantined",
-      "compatibility": "incompatible",
-      "skipped": [
-        ".claude-plugin/icon.png",
-        ".claude-plugin/marketplace.json",
-        ".claude-plugin/plugin.json",
-        ".gitignore",
-        "CONTRIBUTING.md",
-        "docs/README_DE.md",
-        "docs/README_ES.md",
-        "docs/README_FR.md",
-        "docs/README_JA.md",
-        "docs/README_KO.md",
-        "docs/README_PT.md",
-        "docs/README_RU.md",
-        "docs/README_TR.md",
-        "docs/README_ZH.md",
-        "images/graph.png",
-        "images/showcase.png"
-      ],
-      "license": "MIT"
-    },
-    {
       "id": "anything2explainer",
       "verified": true,
       "origin": "upstream",
@@ -285,17 +257,6 @@
       "license": "MIT"
     },
     {
-      "id": "better-design",
-      "verified": true,
-      "origin": "upstream",
-      "files": 49,
-      "commit": "c373ad7fa122b8c0d63b1be756443cc93a56e71d",
-      "security": "review-required",
-      "compatibility": "unchecked",
-      "skipped": [],
-      "license": "MIT"
-    },
-    {
       "id": "blender-core",
       "verified": true,
       "origin": "upstream",
@@ -304,22 +265,6 @@
       "security": "quarantined",
       "compatibility": "unchecked",
       "skipped": [],
-      "license": "MIT"
-    },
-    {
-      "id": "brand-voice",
-      "verified": true,
-      "origin": "upstream",
-      "files": 4,
-      "commit": "bd5aaedab44368d76326d98d488697158b886679",
-      "security": "quarantined",
-      "compatibility": "incompatible",
-      "skipped": [
-        "skills/start-here/scripts/brand_context.py",
-        "skills/start-here/references/brand-memory.md",
-        "skills/start-here/references/output-format.md",
-        "skills/start-here/references/taste-loop.md"
-      ],
       "license": "MIT"
     },
     {
@@ -384,34 +329,6 @@
       "security": "review-required",
       "compatibility": "unchecked",
       "skipped": [],
-      "license": "MIT"
-    },
-    {
-      "id": "convert-site",
-      "verified": true,
-      "origin": "upstream",
-      "files": 54,
-      "commit": "8beb1de5099a2be1ddb1d98ffc7b3682343bc420",
-      "security": "quarantined",
-      "compatibility": "incompatible",
-      "skipped": [
-        "templates/site/.gitignore",
-        "templates/site/.nvmrc",
-        "templates/site/.vercelignore"
-      ],
-      "license": "MIT"
-    },
-    {
-      "id": "cook",
-      "verified": true,
-      "origin": "upstream",
-      "files": 11,
-      "commit": "b23cac6fd9439dfddcab61b14808e7bf72549b46",
-      "security": "quarantined",
-      "compatibility": "incompatible",
-      "skipped": [
-        ".gitignore"
-      ],
       "license": "MIT"
     },
     {
@@ -1628,21 +1545,6 @@
       "license": "MIT"
     },
     {
-      "id": "document-app",
-      "verified": true,
-      "origin": "upstream",
-      "files": 2,
-      "commit": "65444f5140579916b965b8ee157e28728340a518",
-      "security": "quarantined",
-      "compatibility": "incompatible",
-      "skipped": [
-        "ai-shipping/skills/shipping-artifacts/SKILL.md",
-        "ai-shipping/skills/derive-tests/SKILL.md",
-        "ai-shipping/skills/intended-vs-implemented/SKILL.md"
-      ],
-      "license": "MIT"
-    },
-    {
       "id": "douyin-spider",
       "verified": false,
       "origin": "hub-authored-adapter",
@@ -1760,17 +1662,6 @@
       "compatibility": "unchecked",
       "skipped": [],
       "license": "MIT"
-    },
-    {
-      "id": "e2e-red-triage",
-      "verified": true,
-      "origin": "upstream",
-      "files": 4,
-      "commit": "47336d1a25dd434ebec0a37593abf66ccf1fca98",
-      "security": "review-required",
-      "compatibility": "unchecked",
-      "skipped": [],
-      "license": "Apache-2.0"
     },
     {
       "id": "earshot",
@@ -2216,20 +2107,6 @@
       "compatibility": "unchecked",
       "skipped": [],
       "license": "Apache-2.0"
-    },
-    {
-      "id": "house-plan-designer",
-      "verified": true,
-      "origin": "upstream",
-      "files": 101,
-      "commit": "dd5a61070ea0a251fb13a141cd9a282be36fd292",
-      "security": "quarantined",
-      "compatibility": "incompatible",
-      "skipped": [
-        ".gitignore",
-        "assets/template.html"
-      ],
-      "license": "MIT"
     },
     {
       "id": "huashu-art-motion",
@@ -2704,28 +2581,6 @@
       "compatibility": "unchecked",
       "skipped": [],
       "license": "MIT"
-    },
-    {
-      "id": "live-panel",
-      "verified": true,
-      "origin": "upstream",
-      "files": 61,
-      "commit": "d5aa86d8a5729cea2c78f083df672977f168a147",
-      "security": "quarantined",
-      "compatibility": "incompatible",
-      "skipped": [
-        ".gitignore",
-        "examples/excalidraw-aqua/preview.webp",
-        "examples/funnel/funnel.mp4",
-        "examples/funnel/preview.webp",
-        "examples/loop-poteto/loop-poteto.mp4",
-        "examples/loop-poteto/preview-dark.webp",
-        "examples/loop-poteto/preview-light.webp",
-        "examples/ring/ring.mp4",
-        "scripts/scaffold.py",
-        "scripts/verify_view.py"
-      ],
-      "license": "MIT AND OFL-1.1 AND ISC; example visual rights require separate review"
     },
     {
       "id": "logo-design",
@@ -4105,33 +3960,6 @@
       "license": "MIT"
     },
     {
-      "id": "positioning-angles",
-      "verified": true,
-      "origin": "upstream",
-      "files": 8,
-      "commit": "bd5aaedab44368d76326d98d488697158b886679",
-      "security": "quarantined",
-      "compatibility": "incompatible",
-      "skipped": [
-        "skills/start-here/scripts/brand_context.py",
-        "skills/start-here/references/output-format.md",
-        "skills/start-here/references/schemas/ad-matrix.schema.json",
-        "skills/start-here/references/taste-loop.md"
-      ],
-      "license": "MIT"
-    },
-    {
-      "id": "prisma-client-api",
-      "verified": true,
-      "origin": "upstream",
-      "files": 2,
-      "commit": "a6f192959cf43b08aa330fe1ffca090267215812",
-      "security": "review-required",
-      "compatibility": "unchecked",
-      "skipped": [],
-      "license": "MIT"
-    },
-    {
       "id": "prospecting",
       "verified": true,
       "origin": "upstream",
@@ -4406,17 +4234,6 @@
         "teaching/text-settle.tsx"
       ],
       "license": "MIT (stageshow/LICENSE trong repo)"
-    },
-    {
-      "id": "ste",
-      "verified": true,
-      "origin": "upstream",
-      "files": 7,
-      "commit": "f7c104315045849e7bce357664273b4e99bc5119",
-      "security": "quarantined",
-      "compatibility": "incompatible",
-      "skipped": [],
-      "license": "MIT"
     },
     {
       "id": "ste80-humanizer",

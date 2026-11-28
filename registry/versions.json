@@ -1433,14 +1433,6 @@
       "at": "2026-11-16T00:51:32.201Z"
     }
   ],
-  "prisma-client-api": [
-    {
-      "version": "a6f192959cf4",
-      "commit": "a6f192959cf43b08aa330fe1ffca090267215812",
-      "checksum": "cc481f90e1e0418c3306ed60a3af1bc51b20cbd85941a473b596e1e599c5f55b",
-      "at": "2026-11-16T00:51:32.251Z"
-    }
-  ],
   "supabase-postgres-best-practices": [
     {
       "version": "c9be0e931b79",
@@ -1465,36 +1457,6 @@
       "at": "2026-11-17T01:12:03.935Z"
     }
   ],
-  "house-plan-designer": [
-    {
-      "version": "dd5a61070ea0",
-      "commit": "dd5a61070ea0a251fb13a141cd9a282be36fd292",
-      "checksum": "45738e35b7307b21bbf739128b1dcab2e4d51489c1d828fea2a94b27308c5029",
-      "at": "2026-11-17T01:12:03.935Z"
-    }
-  ],
-  "live-panel": [
-    {
-      "version": "d5aa86d8a572",
-      "commit": "d5aa86d8a5729cea2c78f083df672977f168a147",
-      "checksum": "743639350909936919d4076b3c52b6c5b5bc268d57f3ad8f409facee59b9b781",
-      "at": "2026-11-17T01:12:03.935Z"
-    },
-    {
-      "version": "d5aa86d8a572",
-      "commit": "d5aa86d8a5729cea2c78f083df672977f168a147",
-      "checksum": "3b39962b85ac62ec34ca88fc44f872c5f1c8b6683776c6436b70f23c2770b889",
-      "at": "2026-11-17T01:12:03.935Z"
-    }
-  ],
-  "ste": [
-    {
-      "version": "f7c104315045",
-      "commit": "f7c104315045849e7bce357664273b4e99bc5119",
-      "checksum": "2846e663e2656efbc173e7d52bf577dec208f2d9a3b81db9550d8186bc7ff0e9",
-      "at": "2026-11-17T09:13:27.821Z"
-    }
-  ],
   "yomiyasu": [
     {
       "version": "db78b9bc5e86",
@@ -1507,30 +1469,6 @@
       "commit": "db78b9bc5e868549b517a037df7a4d1c93edac23",
       "checksum": "fb0107d9767823b37e8c174bdabf3c795a5a9986759597b7d3869c0840359821",
       "at": "2026-11-17T01:12:03.935Z"
-    }
-  ],
-  "better-design": [
-    {
-      "version": "c373ad7fa122",
-      "commit": "c373ad7fa122b8c0d63b1be756443cc93a56e71d",
-      "checksum": "77713c4c113c37d1b8c5ecf09f9236c9bc977c872d3936820b03bdb431d1fa56",
-      "at": "2026-11-18T11:29:53.237Z"
-    }
-  ],
-  "convert-site": [
-    {
-      "version": "8beb1de5099a",
-      "commit": "8beb1de5099a2be1ddb1d98ffc7b3682343bc420",
-      "checksum": "019720778329feb4bec0361beee81f89d1b723250920c3b4b876938458e6f68a",
-      "at": "2026-11-18T11:28:48.362Z"
-    }
-  ],
-  "e2e-red-triage": [
-    {
-      "version": "47336d1a25dd",
-      "commit": "47336d1a25dd434ebec0a37593abf66ccf1fca98",
-      "checksum": "73af07791c3759a8d01833fea38251e1b3db0fafc2bf5e92fa94f908249af593",
-      "at": "2026-11-18T11:22:34.799Z"
     }
   ],
   "huashu-motion": [
@@ -1549,22 +1487,6 @@
       "at": "2026-11-18T11:22:34.799Z"
     }
   ],
-  "antialgorithm": [
-    {
-      "version": "a6392c0d3538",
-      "commit": "a6392c0d35382cd8fe0676668e2c7b2de4ec9269",
-      "checksum": "b1eb1bb98dcf06eb5783bff12a9812c8890377de728211649e7b45e86261df96",
-      "at": "2026-11-23T16:00:56.799Z"
-    }
-  ],
-  "document-app": [
-    {
-      "version": "65444f514057",
-      "commit": "65444f5140579916b965b8ee157e28728340a518",
-      "checksum": "f184533f8a8bcc9ab26e8c8943764bddab95ca64417dee1e1957633bd5407526",
-      "at": "2026-11-23T16:00:56.799Z"
-    }
-  ],
   "inference-optimisation": [
     {
       "version": "fda968e7fc19",
@@ -1581,35 +1503,11 @@
       "at": "2026-11-23T16:00:56.799Z"
     }
   ],
-  "positioning-angles": [
-    {
-      "version": "bd5aaedab443",
-      "commit": "bd5aaedab44368d76326d98d488697158b886679",
-      "checksum": "79891bcd400ecf42619e65029e544674fb11d2afd877484d06602a9ca8bd9a22",
-      "at": "2026-11-23T16:00:56.799Z"
-    }
-  ],
-  "brand-voice": [
-    {
-      "version": "bd5aaedab443",
-      "commit": "bd5aaedab44368d76326d98d488697158b886679",
-      "checksum": "15a4aca6b9454fcd022ba533dd8c187f2318a092b7e42247ef6c1954f22b1295",
-      "at": "2026-11-24T10:03:56.526Z"
-    }
-  ],
   "cinematic-film": [
     {
       "version": "bf435561c620",
       "commit": "bf435561c6203f90f971300efe952b68b5ec3417",
       "checksum": "dd4e877b23712fed209eca2c93faa636eb004571845eb35294d38d9c444bafb0",
-      "at": "2026-11-24T10:03:56.526Z"
-    }
-  ],
-  "cook": [
-    {
-      "version": "b23cac6fd943",
-      "commit": "b23cac6fd9439dfddcab61b14808e7bf72549b46",
-      "checksum": "f779951b87e55daeed130ba2c89d9b3fd19ed2d7281ad219bab8e2e44ea5b984",
       "at": "2026-11-24T10:03:56.526Z"
     }
   ],

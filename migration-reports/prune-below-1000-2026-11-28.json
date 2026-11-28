@@ -1,0 +1,1847 @@
+{
+  "schemaVersion": 1,
+  "dateVietnam": "2026-11-28",
+  "baseline": "829e114eb7b429ad6431ee1162342e8c36b3a234",
+  "policy": {
+    "operator": "<",
+    "stars": 1000,
+    "exactly1000": "keep",
+    "unknown": "retain; do not delete on stale or missing evidence"
+  },
+  "startedAt": "2026-11-28T15:56:48.021Z",
+  "finishedAt": "2026-11-28T15:57:01.033Z",
+  "skillCount": 89,
+  "repositoryCount": 83,
+  "results": [
+    {
+      "repository": "addyosmani/agent-skills",
+      "previousStars": 120878,
+      "ids": [
+        "accessibility-engineering"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 120908,
+      "canonicalRepository": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "checkedAt": "2026-11-28T15:57:00.699Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/addyosmani/agent-skills/stargazers",
+        "responseSha256": "4862c750cc5e50873adb37f11f93a198368ab82b0634d0bee1cbc5adfe1a38fc"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Agents365-ai/drawio-skill",
+      "previousStars": 10968,
+      "ids": [
+        "drawio-skill"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 10969,
+      "canonicalRepository": "Agents365-ai/drawio-skill",
+      "url": "https://github.com/Agents365-ai/drawio-skill",
+      "checkedAt": "2026-11-28T15:56:56.803Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/Agents365-ai/drawio-skill/stargazers",
+        "responseSha256": "66a976ce088e6e5861fce3c226fdf18f502852fef9ea5849576fcffadd1ebf7c"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "alchaincyf/huashu-art-motion",
+      "previousStars": 7846,
+      "ids": [
+        "huashu-art-motion"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 7858,
+      "canonicalRepository": "alchaincyf/huashu-art-motion",
+      "url": "https://github.com/alchaincyf/huashu-art-motion",
+      "checkedAt": "2026-11-28T15:56:55.334Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/alchaincyf/huashu-art-motion/stargazers",
+        "responseSha256": "f912512ffd63402e4e4cf7e79dd40453633d873918b8e84da924aada6776a323"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "alchaincyf/huashu-motion",
+      "previousStars": 3289,
+      "ids": [
+        "huashu-motion"
+      ],
+      "method": "github-rest",
+      "stars": 3293,
+      "canonicalRepository": "alchaincyf/huashu-motion",
+      "url": "https://api.github.com/repos/alchaincyf/huashu-motion",
+      "checkedAt": "2026-11-28T15:56:52.551Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-18T12:19:27Z",
+        "pushedAt": "2026-11-23T06:08:00Z",
+        "archived": false,
+        "etag": "W/\"1859192f572c9cbb5b0575178c96dfa8286dcc5776b1d94155f5fb99c6e14960\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "alexgaoth/awesome-reverse-engineered",
+      "previousStars": 1583,
+      "ids": [
+        "find-reverse-engineered"
+      ],
+      "method": "github-rest",
+      "stars": 1583,
+      "canonicalRepository": "alexgaoth/awesome-reverse-engineered",
+      "url": "https://api.github.com/repos/alexgaoth/awesome-reverse-engineered",
+      "checkedAt": "2026-11-28T15:56:50.129Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-11T17:30:10Z",
+        "pushedAt": "2026-11-28T15:47:48Z",
+        "archived": false,
+        "etag": "W/\"1cf22a94c58834a91f5008f561c504a7987abd0b7367347176e3af105d746969\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "andyhuo520/digital-human-koubo",
+      "previousStars": 2262,
+      "ids": [
+        "digital-human-koubo"
+      ],
+      "method": "github-rest",
+      "stars": 2263,
+      "canonicalRepository": "andyhuo520/digital-human-koubo",
+      "url": "https://api.github.com/repos/andyhuo520/digital-human-koubo",
+      "checkedAt": "2026-11-28T15:56:51.141Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-26T04:34:09Z",
+        "pushedAt": "2026-10-31T12:05:46Z",
+        "archived": false,
+        "etag": "W/\"e7de4da6fc228548cd147998b45b13dd07bcba4431bf2d3203db6447dd5ee334\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "bangtutorial/bang-motion",
+      "previousStars": 3127,
+      "ids": [
+        "bang-motion"
+      ],
+      "method": "github-rest",
+      "stars": 3139,
+      "canonicalRepository": "bangtutorial/bang-motion",
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion",
+      "checkedAt": "2026-11-28T15:56:52.212Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-09-05T21:07:55Z",
+        "pushedAt": "2026-09-15T04:45:32Z",
+        "archived": false,
+        "etag": "W/\"38a6fd6de1903ad20952374a55d413b359ea6965947b25b1587214b19cd6721b\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "benjitaylor/skills",
+      "previousStars": 4253,
+      "ids": [
+        "stageshow"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 4257,
+      "canonicalRepository": "benjitaylor/skills",
+      "url": "https://github.com/benjitaylor/skills",
+      "checkedAt": "2026-11-28T15:56:53.696Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/benjitaylor/skills/stargazers",
+        "responseSha256": "4b537abed6ab720db7e8156e2a3d00362195dfa49dd45bda4417749a24c05fb1"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "blader/humanizer",
+      "previousStars": 74500,
+      "ids": [
+        "humanizer"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 74557,
+      "canonicalRepository": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "checkedAt": "2026-11-28T15:56:59.460Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/blader/humanizer/stargazers",
+        "responseSha256": "4026b836f0e5c0c3116069c918276aea4050b962e4a666f44ecd2e2da78296db"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "boringmarketer/boring-marketing-skills",
+      "previousStars": 889,
+      "ids": [
+        "brand-voice",
+        "positioning-angles"
+      ],
+      "method": "github-rest",
+      "stars": 893,
+      "canonicalRepository": "boringmarketer/boring-marketing-skills",
+      "url": "https://api.github.com/repos/boringmarketer/boring-marketing-skills",
+      "checkedAt": "2026-11-28T15:56:49.343Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-11-16T15:09:46Z",
+        "pushedAt": "2026-11-17T22:53:58Z",
+        "archived": false,
+        "etag": "W/\"3e41298824b520b7b53cffdda07b97037e1db478508c227535fbc7309da3bd95\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "caru-ini/stack-diagram",
+      "previousStars": 2982,
+      "ids": [
+        "stack-diagram"
+      ],
+      "method": "github-rest",
+      "stars": 2981,
+      "canonicalRepository": "caru-ini/stack-diagram",
+      "url": "https://api.github.com/repos/caru-ini/stack-diagram",
+      "checkedAt": "2026-11-28T15:56:51.899Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-11-01T05:35:12Z",
+        "pushedAt": "2026-11-24T05:26:39Z",
+        "archived": false,
+        "etag": "W/\"b0603f67624d7e2f61cab83d489a4a02cb14a16b5442e0965a97fa4443c8ccca\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "previousStars": 63112,
+      "ids": [
+        "aso",
+        "customer-research",
+        "prospecting"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 63133,
+      "canonicalRepository": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "checkedAt": "2026-11-28T15:56:59.097Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/coreyhaines31/marketingskills/stargazers",
+        "responseSha256": "ff3c64253b58327fcce6f8ecabd62f72ad6ef466e41ebb52e620e4b452078545"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "cv-cat/DouYin_Spider",
+      "previousStars": 3750,
+      "ids": [
+        "douyin-spider"
+      ],
+      "method": "github-rest",
+      "stars": 3751,
+      "canonicalRepository": "cv-cat/DouYin_Spider",
+      "url": "https://api.github.com/repos/cv-cat/DouYin_Spider",
+      "checkedAt": "2026-11-28T15:56:52.911Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2023-10-17T08:30:42Z",
+        "pushedAt": "2026-10-23T03:24:05Z",
+        "archived": false,
+        "etag": "W/\"d3a98e969e2995084f289d1d1e3c7b66c180c940dd9faddf42e54523fcbe5e00\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "daveebbelaar/bama",
+      "previousStars": 1995,
+      "ids": [
+        "build-and-verify",
+        "improve-architecture",
+        "ux-design"
+      ],
+      "method": "github-rest",
+      "stars": 1997,
+      "canonicalRepository": "daveebbelaar/bama",
+      "url": "https://api.github.com/repos/daveebbelaar/bama",
+      "checkedAt": "2026-11-28T15:56:50.809Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-24T08:44:36Z",
+        "pushedAt": "2026-11-05T13:09:56Z",
+        "archived": false,
+        "etag": "W/\"a7d73736f7f78737a9a0d09652f258297cb62b7599ca0c9925d3f796c9d03b91\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "DenisSergeevitch/ex-ussr-kinship-research",
+      "previousStars": 2808,
+      "ids": [
+        "ex-ussr-kinship-research"
+      ],
+      "method": "github-rest",
+      "stars": 2811,
+      "canonicalRepository": "DenisSergeevitch/ex-ussr-kinship-research",
+      "url": "https://api.github.com/repos/DenisSergeevitch/ex-ussr-kinship-research",
+      "checkedAt": "2026-11-28T15:56:51.837Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-25T10:05:56Z",
+        "pushedAt": "2026-11-28T11:44:22Z",
+        "archived": false,
+        "etag": "W/\"91a271d1e66c4f178a79715881f84304a3a2fab042a796b32310b011a5f77144\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Dodaios/ste80-humanizer",
+      "previousStars": 1171,
+      "ids": [
+        "ste80-humanizer"
+      ],
+      "method": "github-rest",
+      "stars": 1174,
+      "canonicalRepository": "Dodaios/ste80-humanizer",
+      "url": "https://api.github.com/repos/Dodaios/ste80-humanizer",
+      "checkedAt": "2026-11-28T15:56:50.058Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-11-09T17:18:59Z",
+        "pushedAt": "2026-11-24T17:04:48Z",
+        "archived": false,
+        "etag": "W/\"9342beb2be4f3afcdfde4fce3743a5410ba8a58e2fba5fd3bc4873972c87b412\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "DozenTwelve/Papermorph",
+      "previousStars": 2297,
+      "ids": [
+        "papermorph"
+      ],
+      "method": "github-rest",
+      "stars": 2306,
+      "canonicalRepository": "DozenTwelve/Papermorph",
+      "url": "https://api.github.com/repos/DozenTwelve/Papermorph",
+      "checkedAt": "2026-11-28T15:56:51.476Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-03T01:38:22Z",
+        "pushedAt": "2026-11-28T05:59:56Z",
+        "archived": false,
+        "etag": "W/\"ae3ba4eea5d07320fd18eb603c178e7f29a8ba345168388a1865de8ebcf34e7e\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "dualface/ste-zh",
+      "previousStars": 919,
+      "ids": [
+        "ste"
+      ],
+      "method": "github-rest",
+      "stars": 919,
+      "canonicalRepository": "dualface/ste-zh",
+      "url": "https://api.github.com/repos/dualface/ste-zh",
+      "checkedAt": "2026-11-28T15:56:49.658Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-05T16:45:04Z",
+        "pushedAt": "2026-11-12T03:12:38Z",
+        "archived": false,
+        "etag": "W/\"fd6a1b504c20d16788ad652f504667577c724631cfd786b3be6195a12b897874\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "DUNHKpcc/Claude-Guardian",
+      "previousStars": 2281,
+      "ids": [
+        "claude-guardian"
+      ],
+      "method": "github-rest",
+      "stars": 2283,
+      "canonicalRepository": "DUNHKpcc/Claude-Guardian",
+      "url": "https://api.github.com/repos/DUNHKpcc/Claude-Guardian",
+      "checkedAt": "2026-11-28T15:56:51.159Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-15T06:09:53Z",
+        "pushedAt": "2026-11-20T10:30:13Z",
+        "archived": false,
+        "etag": "W/\"dfc66f3ed7d7dcb3c54777b41c84084c5de6a9b6f7b6509ab34c7d91bedbdcb2\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "EL4CTEO/blender-skills",
+      "previousStars": 3019,
+      "ids": [
+        "blender-core"
+      ],
+      "method": "github-rest",
+      "stars": 3026,
+      "canonicalRepository": "EL4CTEO/blender-skills",
+      "url": "https://api.github.com/repos/EL4CTEO/blender-skills",
+      "checkedAt": "2026-11-28T15:56:52.188Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-14T19:08:14Z",
+        "pushedAt": "2026-11-27T19:06:54Z",
+        "archived": false,
+        "etag": "W/\"f7e6e3b91922b07000577e4b8f26785f2387c6a84282d986a7aa368da5804756\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "elvarofficial/teardown",
+      "previousStars": 4349,
+      "ids": [
+        "teardown"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 4358,
+      "canonicalRepository": "elvarofficial/teardown",
+      "url": "https://github.com/elvarofficial/teardown",
+      "checkedAt": "2026-11-28T15:56:53.747Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/elvarofficial/teardown/stargazers",
+        "responseSha256": "db9285319663e21f9c266f435a4b9c64d910a91c13affef19ccf089e309bb949"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "erkamyaman/rust-anything",
+      "previousStars": 10999,
+      "ids": [
+        "rust-anything"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 11053,
+      "canonicalRepository": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "checkedAt": "2026-11-28T15:56:56.811Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/erkamyaman/rust-anything/stargazers",
+        "responseSha256": "05cc11d69a30b7d2692b7774fcdb87af5db3bf55e63a9937000016cdf207a884"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "ethanplusai/astro-conversion-kit",
+      "previousStars": 140,
+      "ids": [
+        "convert-site"
+      ],
+      "method": "github-rest",
+      "stars": 140,
+      "canonicalRepository": "ethanplusai/astro-conversion-kit",
+      "url": "https://api.github.com/repos/ethanplusai/astro-conversion-kit",
+      "checkedAt": "2026-11-28T15:56:48.581Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-22T21:37:28Z",
+        "pushedAt": "2026-10-31T18:10:52Z",
+        "archived": false,
+        "etag": "W/\"aa12f213d705a384f009b9a544bc5c1d5cdcc59a4ff0a45115da3e9672e04400\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "FFmpeg/FFmpeg",
+      "previousStars": 68294,
+      "ids": [
+        "ffmpeg-cli"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 68301,
+      "canonicalRepository": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "checkedAt": "2026-11-28T15:56:59.078Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/FFmpeg/FFmpeg/stargazers",
+        "responseSha256": "6d6569a1aeb8b50f52c6134873580dbe84abc4e56671c014875fbde5ba55d5c8"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "goodnight000/api-anything",
+      "previousStars": 3952,
+      "ids": [
+        "api-anything"
+      ],
+      "method": "github-rest",
+      "stars": 3959,
+      "canonicalRepository": "goodnight000/api-anything",
+      "url": "https://api.github.com/repos/goodnight000/api-anything",
+      "checkedAt": "2026-11-28T15:56:52.998Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-09-27T11:44:26Z",
+        "pushedAt": "2026-11-28T03:18:25Z",
+        "archived": false,
+        "etag": "W/\"8106be787428f55425b0da34afc72fc6b8c16843dbd26438940c2103e49e6c20\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "google/elephant-goldfish-model",
+      "previousStars": 23527,
+      "ids": [
+        "egm-draft"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 23588,
+      "canonicalRepository": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "checkedAt": "2026-11-28T15:56:58.016Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/google/elephant-goldfish-model/stargazers",
+        "responseSha256": "76567cc7394476d7282514a2ef95c29e0e4e7584b627e894480488f539d17d67"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "hanzohanzhe/Grandet",
+      "previousStars": 1583,
+      "ids": [
+        "grandet-api-price-finder"
+      ],
+      "method": "github-rest",
+      "stars": 1585,
+      "canonicalRepository": "hanzohanzhe/Grandet",
+      "url": "https://api.github.com/repos/hanzohanzhe/Grandet",
+      "checkedAt": "2026-11-28T15:56:50.457Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-05T06:50:33Z",
+        "pushedAt": "2026-11-07T20:59:58Z",
+        "archived": false,
+        "etag": "W/\"6a1a1d686ba397d4226ad95abd45cf1dbcb793ef52c8467811150955467e0305\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "heydamir/unslop",
+      "previousStars": 22864,
+      "ids": [
+        "unslop"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 22944,
+      "canonicalRepository": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "checkedAt": "2026-11-28T15:56:57.811Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/heydamir/unslop/stargazers",
+        "responseSha256": "3467569a36f18a1157a4b8af088911e4a7a788a441d0b39409bde506b39a8f8b"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "previousStars": 91801,
+      "ids": [
+        "hyperframes"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 91899,
+      "canonicalRepository": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "checkedAt": "2026-11-28T15:57:00.030Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/heygen-com/hyperframes/stargazers",
+        "responseSha256": "b879f07c053598e36700188113ceb198d52126f222e19ad17bbaf5c23c29e211"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Jakeschincariol/arena-skill",
+      "previousStars": 1635,
+      "ids": [
+        "arena"
+      ],
+      "method": "github-rest",
+      "stars": 1638,
+      "canonicalRepository": "Jakeschincariol/arena-skill",
+      "url": "https://api.github.com/repos/Jakeschincariol/arena-skill",
+      "checkedAt": "2026-11-28T15:56:50.466Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-09-27T13:20:04Z",
+        "pushedAt": "2026-09-27T13:20:07Z",
+        "archived": false,
+        "etag": "W/\"fb3152615901a7d2bab2a5a36cfd853b92e2e3a3c6e54b66b220e7e7debce2b4\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Jakeschincariol/day-trader-skill",
+      "previousStars": 9960,
+      "ids": [
+        "trader-scanner"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 9976,
+      "canonicalRepository": "Jakeschincariol/day-trader-skill",
+      "url": "https://github.com/Jakeschincariol/day-trader-skill",
+      "checkedAt": "2026-11-28T15:56:56.266Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/Jakeschincariol/day-trader-skill/stargazers",
+        "responseSha256": "99d89162c520278c786d8512703edbc9d34ae77f3981fd2822f6700b76c71abf"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Jakeschincariol/founder-skill",
+      "previousStars": 5263,
+      "ids": [
+        "founder-skill"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 5292,
+      "canonicalRepository": "Jakeschincariol/founder-skill",
+      "url": "https://github.com/Jakeschincariol/founder-skill",
+      "checkedAt": "2026-11-28T15:56:54.169Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/Jakeschincariol/founder-skill/stargazers",
+        "responseSha256": "4b050517869d4b769ffdeb071a24368209565f4d868151c5a19bde58862db9cf"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Jakeschincariol/instagram-agent-skill",
+      "previousStars": 10014,
+      "ids": [
+        "instagram-agent-skill"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 10055,
+      "canonicalRepository": "Jakeschincariol/instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "checkedAt": "2026-11-28T15:56:56.279Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/Jakeschincariol/instagram-agent-skill/stargazers",
+        "responseSha256": "b0452e33b927ddb890b3469390721342e26efe145b47d17c9d92900390256a61"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Jakeschincariol/linkedin-agent-skill",
+      "previousStars": 4051,
+      "ids": [
+        "li-post"
+      ],
+      "method": "github-rest",
+      "stars": 4057,
+      "canonicalRepository": "Jakeschincariol/linkedin-agent-skill",
+      "url": "https://api.github.com/repos/Jakeschincariol/linkedin-agent-skill",
+      "checkedAt": "2026-11-28T15:56:53.074Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-09-07T22:58:16Z",
+        "pushedAt": "2026-09-17T11:27:52Z",
+        "archived": false,
+        "etag": "W/\"701e7405bf78600c95b7df8386798e38e8fc6525497eada4f4a89cbb1c997640\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Jakeschincariol/replica-skill",
+      "previousStars": 10866,
+      "ids": [
+        "replica-recon"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 10874,
+      "canonicalRepository": "Jakeschincariol/replica-skill",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "checkedAt": "2026-11-28T15:56:56.365Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/Jakeschincariol/replica-skill/stargazers",
+        "responseSha256": "cfad5523b93fb09f8c82becaeee6dd58ccf56227841b4a9a9eb49b6de426d95c"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Jakeschincariol/youtube-agent-skill",
+      "previousStars": 7854,
+      "ids": [
+        "youtube-agent-skill"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 7878,
+      "canonicalRepository": "Jakeschincariol/youtube-agent-skill",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "checkedAt": "2026-11-28T15:56:55.227Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/Jakeschincariol/youtube-agent-skill/stargazers",
+        "responseSha256": "eaf94a41904982fb4246677d5138e65dffc9c8f2026fc458746e582ed14a921b"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "janestreet/agent_skills",
+      "previousStars": 12121,
+      "ids": [
+        "socratic-tutor"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 12141,
+      "canonicalRepository": "janestreet/agent_skills",
+      "url": "https://github.com/janestreet/agent_skills",
+      "checkedAt": "2026-11-28T15:56:57.267Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/janestreet/agent_skills/stargazers",
+        "responseSha256": "eee039d5bfff3f69c4308540aded566fe17ace9f9c6199be0b10bcb680220874"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "juliobsz/skills",
+      "previousStars": 1437,
+      "ids": [
+        "jury"
+      ],
+      "method": "github-rest",
+      "stars": 1441,
+      "canonicalRepository": "juliobsz/skills",
+      "url": "https://api.github.com/repos/juliobsz/skills",
+      "checkedAt": "2026-11-28T15:56:50.070Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-12T00:07:32Z",
+        "pushedAt": "2026-10-26T15:35:41Z",
+        "archived": false,
+        "etag": "W/\"0e172205bffd6b41f3fc7fdc0a30c8fc4b96d5fcfd1127cfebcd832a9271a19d\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "JuneYaooo/rea-video",
+      "previousStars": 14128,
+      "ids": [
+        "rea-video"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 14170,
+      "canonicalRepository": "JuneYaooo/rea-video",
+      "url": "https://github.com/JuneYaooo/rea-video",
+      "checkedAt": "2026-11-28T15:56:57.352Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/JuneYaooo/rea-video/stargazers",
+        "responseSha256": "a6d8358d5b005c10cf8a8c8fd3bd109b3c17f331fbf50e49b31983225315f2ec"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "kaankiziltug/logo-design-skill",
+      "previousStars": 7971,
+      "ids": [
+        "logo-design"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 7982,
+      "canonicalRepository": "kaankiziltug/logo-design-skill",
+      "url": "https://github.com/kaankiziltug/logo-design-skill",
+      "checkedAt": "2026-11-28T15:56:55.314Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/kaankiziltug/logo-design-skill/stargazers",
+        "responseSha256": "8eb08013ae9f5abc5ef05042e9ffa2579ac25a02e91e23a6f26d65508455e187"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "kajisho5/ffmpeg-skill",
+      "previousStars": 12127,
+      "ids": [
+        "ffmpeg-skill"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 12191,
+      "canonicalRepository": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "checkedAt": "2026-11-28T15:56:57.413Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/kajisho5/ffmpeg-skill/stargazers",
+        "responseSha256": "dfbcc4bcff5ff61aa6a7d305d8e978241be2f6fc03a7c0941a2c742a5b02e9f0"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "kaomei/stickman-video-director",
+      "previousStars": 8812,
+      "ids": [
+        "directing-stickman-videos"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 8849,
+      "canonicalRepository": "kaomei/stickman-video-director",
+      "url": "https://github.com/kaomei/stickman-video-director",
+      "checkedAt": "2026-11-28T15:56:55.780Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/kaomei/stickman-video-director/stargazers",
+        "responseSha256": "87fd30609ca364853a4b34a1b029c878f123b4fa4fb50baadcc1514907e95090"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "KKKKhazix/agent-autoloop",
+      "previousStars": 6757,
+      "ids": [
+        "agent-autoloop"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 6764,
+      "canonicalRepository": "KKKKhazix/agent-autoloop",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "checkedAt": "2026-11-28T15:56:54.742Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/KKKKhazix/agent-autoloop/stargazers",
+        "responseSha256": "6646ce0ad6b604606c0b8c0923d15d3e4a5e780b1f539b1fef79da68ba561f59"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "lemomo-ai/lemo-opuscar",
+      "previousStars": 22225,
+      "ids": [
+        "lemo-opuscar"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 22320,
+      "canonicalRepository": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "checkedAt": "2026-11-28T15:56:58.009Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/lemomo-ai/lemo-opuscar/stargazers",
+        "responseSha256": "ee157fd27991d76310d6c3505e6fa207e331763c7cf7ef018543207f8c81d0c1"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Leonxlnx/cook",
+      "previousStars": 870,
+      "ids": [
+        "cook"
+      ],
+      "method": "github-rest",
+      "stars": 872,
+      "canonicalRepository": "Leonxlnx/cook",
+      "url": "https://api.github.com/repos/Leonxlnx/cook",
+      "checkedAt": "2026-11-28T15:56:48.982Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-31T21:48:38Z",
+        "pushedAt": "2026-10-31T21:48:44Z",
+        "archived": false,
+        "etag": "W/\"fcfc64ca3614baebee615b374c801c0611efd15f575956a1d90a84d7300d7035\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "Leonxlnx/earshot",
+      "previousStars": 5965,
+      "ids": [
+        "earshot"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 5978,
+      "canonicalRepository": "Leonxlnx/earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "checkedAt": "2026-11-28T15:56:54.308Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/Leonxlnx/earshot/stargazers",
+        "responseSha256": "2a85e125140036e7374291ba472c04b7d69fc589d144e58d88ba301b59324ec8"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "mankidev/antialgorithm",
+      "previousStars": 931,
+      "ids": [
+        "antialgorithm"
+      ],
+      "method": "github-rest",
+      "stars": 936,
+      "canonicalRepository": "mankidev/antialgorithm",
+      "url": "https://api.github.com/repos/mankidev/antialgorithm",
+      "checkedAt": "2026-11-28T15:56:49.708Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-11-14T09:48:23Z",
+        "pushedAt": "2026-11-26T08:55:26Z",
+        "archived": false,
+        "etag": "W/\"5673878c74139b30fd2e796bcf9b12ff415f53da752720613875b522a50e32e1\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "mattpocock/skills",
+      "previousStars": 334527,
+      "ids": [
+        "code-review"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 334607,
+      "canonicalRepository": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "checkedAt": "2026-11-28T15:57:01.028Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/mattpocock/skills/stargazers",
+        "responseSha256": "96980ccb704a250999e49f9a785912efb0aac9c42be16516219941bc9cd53aa4"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "mikehasa/golive-skill",
+      "previousStars": 1620,
+      "ids": [
+        "golive"
+      ],
+      "method": "github-rest",
+      "stars": 1622,
+      "canonicalRepository": "mikehasa/golive-skill",
+      "url": "https://api.github.com/repos/mikehasa/golive-skill",
+      "checkedAt": "2026-11-28T15:56:50.414Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-09-23T13:37:26Z",
+        "pushedAt": "2026-10-11T21:04:01Z",
+        "archived": false,
+        "etag": "W/\"68228d770508eebe747a40c69f130891aed9ef55135ad9c84b2d6640afbfa51b\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Moddingflow/better-design",
+      "previousStars": 102,
+      "ids": [
+        "better-design"
+      ],
+      "method": "github-rest",
+      "stars": 104,
+      "canonicalRepository": "Moddingflow/better-design",
+      "url": "https://api.github.com/repos/Moddingflow/better-design",
+      "checkedAt": "2026-11-28T15:56:48.640Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-09-26T19:54:37Z",
+        "pushedAt": "2026-10-27T11:02:09Z",
+        "archived": false,
+        "etag": "W/\"0bb97cae08acfb79bab274ed48d74a4fd85adc7c1f784b40ccbd9f1afc8bd4d0\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "Moh4696/cinematic-skill",
+      "previousStars": 1113,
+      "ids": [
+        "cinematic-film"
+      ],
+      "method": "github-rest",
+      "stars": 1120,
+      "canonicalRepository": "Moh4696/cinematic-skill",
+      "url": "https://api.github.com/repos/Moh4696/cinematic-skill",
+      "checkedAt": "2026-11-28T15:56:49.738Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-11-09T07:58:11Z",
+        "pushedAt": "2026-11-09T15:35:12Z",
+        "archived": false,
+        "etag": "W/\"3dcf7db6d7e77499267631f7d35437c6709dfc155f177b299603c9f43a668ba7\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "morganlinton/BeautifulRust",
+      "previousStars": 2168,
+      "ids": [
+        "beautiful-rust"
+      ],
+      "method": "github-rest",
+      "stars": 2167,
+      "canonicalRepository": "morganlinton/BeautifulRust",
+      "url": "https://api.github.com/repos/morganlinton/BeautifulRust",
+      "checkedAt": "2026-11-28T15:56:50.801Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-23T03:01:11Z",
+        "pushedAt": "2026-11-08T17:21:11Z",
+        "archived": false,
+        "etag": "W/\"b6bd4ab1219db4b53f077c5873f37324937d3bf6606ce35fe219bcc6a11bbf41\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Motionsites-AI/claude-skill",
+      "previousStars": 2685,
+      "ids": [
+        "motionsites-web-builder"
+      ],
+      "method": "github-rest",
+      "stars": 2690,
+      "canonicalRepository": "Motionsites-AI/claude-skill",
+      "url": "https://api.github.com/repos/Motionsites-AI/claude-skill",
+      "checkedAt": "2026-11-28T15:56:51.491Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-26T06:58:45Z",
+        "pushedAt": "2026-11-23T08:51:21Z",
+        "archived": false,
+        "etag": "W/\"aff645f99110a3251d6721574e0821ecaffca176e60da53a537c414db2abbf4d\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "mrdoob/three.js",
+      "previousStars": 119604,
+      "ids": [
+        "threejs-development"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 119624,
+      "canonicalRepository": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "checkedAt": "2026-11-28T15:57:00.552Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/mrdoob/three.js/stargazers",
+        "responseSha256": "c03c98a1f48fcbbdc54554a2c0359b5fd3d0c46461b43ed00bad16037512df4d"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "mromidev/claude-animated-shorts",
+      "previousStars": 5280,
+      "ids": [
+        "cartoon-3d-short"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 5313,
+      "canonicalRepository": "mromidev/claude-animated-shorts",
+      "url": "https://github.com/mromidev/claude-animated-shorts",
+      "checkedAt": "2026-11-28T15:56:54.191Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/mromidev/claude-animated-shorts/stargazers",
+        "responseSha256": "2f7bd28543e8472fe80d34b6046ea8540fe62ef9ee7590f4e02711e3b9abbc8e"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "mvanhorn/last30days-skill",
+      "previousStars": 76607,
+      "ids": [
+        "last30days"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 76685,
+      "canonicalRepository": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "checkedAt": "2026-11-28T15:56:59.678Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/mvanhorn/last30days-skill/stargazers",
+        "responseSha256": "bd17f2486c4b60bbb1ce03a21b803686c242dbb9d88e106c71cab71326ffb2c2"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "nanaism/yomiyasu",
+      "previousStars": 3577,
+      "ids": [
+        "yomiyasu"
+      ],
+      "method": "github-rest",
+      "stars": 3582,
+      "canonicalRepository": "nanaism/yomiyasu",
+      "url": "https://api.github.com/repos/nanaism/yomiyasu",
+      "checkedAt": "2026-11-28T15:56:52.714Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-09-30T11:49:32Z",
+        "pushedAt": "2026-11-25T08:20:26Z",
+        "archived": false,
+        "etag": "W/\"f48912bf72dd4b13f677888b280d9f1b0a4d436470009638669eb5e796f2aa24\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "NiazMorshed2007/reanimate",
+      "previousStars": 2719,
+      "ids": [
+        "reanimate"
+      ],
+      "method": "github-rest",
+      "stars": 2730,
+      "canonicalRepository": "NiazMorshed2007/reanimate",
+      "url": "https://api.github.com/repos/NiazMorshed2007/reanimate",
+      "checkedAt": "2026-11-28T15:56:51.537Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-29T06:20:59Z",
+        "pushedAt": "2026-10-31T12:49:35Z",
+        "archived": false,
+        "etag": "W/\"59294bff43b6243b9c1962a95a077323c73e05cf70a71f99da0ee21f19b0c132\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "nicobailon/visual-explainer",
+      "previousStars": 11323,
+      "ids": [
+        "visual-explainer"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 11327,
+      "canonicalRepository": "nicobailon/visual-explainer",
+      "url": "https://github.com/nicobailon/visual-explainer",
+      "checkedAt": "2026-11-28T15:56:56.876Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/nicobailon/visual-explainer/stargazers",
+        "responseSha256": "b18d42d4613378a17e1f19485742582689689f622b01f0c14f36d53de7f2fcee"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "obra/superpowers",
+      "previousStars": 328703,
+      "ids": [
+        "systematic-debugging"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 328845,
+      "canonicalRepository": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "checkedAt": "2026-11-28T15:57:00.881Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/obra/superpowers/stargazers",
+        "responseSha256": "b6c6b1bbb43694073bbf5fb9248b2f84c5bba43218e28db83b8860318f736083"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "oil-oil/oil-ui",
+      "previousStars": 4057,
+      "ids": [
+        "oil-ui"
+      ],
+      "method": "github-rest",
+      "stars": 4060,
+      "canonicalRepository": "oil-oil/oil-ui",
+      "url": "https://api.github.com/repos/oil-oil/oil-ui",
+      "checkedAt": "2026-11-28T15:56:53.263Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-09-30T03:55:35Z",
+        "pushedAt": "2026-11-25T00:36:01Z",
+        "archived": false,
+        "etag": "W/\"c9a40aa1e5ff32ff509bd5a8561827bd9e89d3b41211f91095ff75921a4f8184\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Oldcircle/geo-sleuth",
+      "previousStars": 7765,
+      "ids": [
+        "geo-sleuth"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 7775,
+      "canonicalRepository": "Oldcircle/geo-sleuth",
+      "url": "https://github.com/Oldcircle/geo-sleuth",
+      "checkedAt": "2026-11-28T15:56:54.789Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/Oldcircle/geo-sleuth/stargazers",
+        "responseSha256": "f8e72294ef37f42b029a6cd9b83f58137452453bd11a28bcc1dc1a038d4b4dde"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "OthmanAdi/planning-with-files",
+      "previousStars": 28269,
+      "ids": [
+        "planning-with-files"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 28268,
+      "canonicalRepository": "OthmanAdi/planning-with-files",
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "checkedAt": "2026-11-28T15:56:58.415Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/OthmanAdi/planning-with-files/stargazers",
+        "responseSha256": "346fac8a0ed88e986763032b7e13074ee699077f892be56796fc1d615b24f33d"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "patch-gg/pixelfx",
+      "previousStars": 9712,
+      "ids": [
+        "pixelfx"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 9726,
+      "canonicalRepository": "patch-gg/pixelfx",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "checkedAt": "2026-11-28T15:56:55.817Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/patch-gg/pixelfx/stargazers",
+        "responseSha256": "bb9f94f1121d5f14ef7c5ee84f3811fa3aabcb00e85d1661b61a92bb42c6cb81"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "pbakaus/impeccable",
+      "previousStars": 118302,
+      "ids": [
+        "impeccable"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 118369,
+      "canonicalRepository": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "checkedAt": "2026-11-28T15:57:00.193Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/pbakaus/impeccable/stargazers",
+        "responseSha256": "b227fe748b1383c67acf0df0caef9bc5aa9866ad996b0408d02bb72dc7455cab"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "phuryn/product-engineering",
+      "previousStars": 824,
+      "ids": [
+        "document-app"
+      ],
+      "method": "github-rest",
+      "stars": 826,
+      "canonicalRepository": "phuryn/product-engineering",
+      "url": "https://api.github.com/repos/phuryn/product-engineering",
+      "checkedAt": "2026-11-28T15:56:48.935Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-29T11:32:54Z",
+        "pushedAt": "2026-11-26T17:41:09Z",
+        "archived": false,
+        "etag": "W/\"fa57590686df500707405a50270af044501379a8c0ffa94a74b807ba1d4c95ab\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "prisma/skills",
+      "previousStars": 80,
+      "ids": [
+        "prisma-client-api"
+      ],
+      "method": "github-rest",
+      "stars": 80,
+      "canonicalRepository": "prisma/skills",
+      "url": "https://api.github.com/repos/prisma/skills",
+      "checkedAt": "2026-11-28T15:56:48.647Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-01-23T10:14:07Z",
+        "pushedAt": "2026-11-26T08:20:08Z",
+        "archived": false,
+        "etag": "W/\"2b5eeb7875778f43f47a2de67fc3d25e403c924c85ca2e43c3fee7d8c818ddc2\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "QingYunA/answer-me-with-html",
+      "previousStars": 6704,
+      "ids": [
+        "answer-me-with-html"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 6707,
+      "canonicalRepository": "QingYunA/answer-me-with-html",
+      "url": "https://github.com/QingYunA/answer-me-with-html",
+      "checkedAt": "2026-11-28T15:56:54.694Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/QingYunA/answer-me-with-html/stargazers",
+        "responseSha256": "af036fa9149d22babe17d15ca388fca04dbbe007d894c83e45e067899172e515"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "rehan-remade/universal-modder",
+      "previousStars": 9927,
+      "ids": [
+        "mod-any-game"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 9926,
+      "canonicalRepository": "rehan-remade/universal-modder",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "checkedAt": "2026-11-28T15:56:55.893Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/rehan-remade/universal-modder/stargazers",
+        "responseSha256": "76085920fbf693a367d32096052a3e93374cd52cbd428ab6498928ed19c5e806"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "remotion-dev/remotion",
+      "previousStars": 76275,
+      "ids": [
+        "remotion-integration"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 76305,
+      "canonicalRepository": "remotion-dev/remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "checkedAt": "2026-11-28T15:56:59.610Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/remotion-dev/remotion/stargazers",
+        "responseSha256": "ee54a486b474b69b30080daa03ceb030812b3d85d9ab75dff6a1a6f82dc97ec2"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "sno-ai/sno-station-skills",
+      "previousStars": 874,
+      "ids": [
+        "e2e-red-triage"
+      ],
+      "method": "github-rest",
+      "stars": 874,
+      "canonicalRepository": "sno-ai/sno-station-skills",
+      "url": "https://api.github.com/repos/sno-ai/sno-station-skills",
+      "checkedAt": "2026-11-28T15:56:49.296Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-01T04:18:51Z",
+        "pushedAt": "2026-11-27T16:11:12Z",
+        "archived": false,
+        "etag": "W/\"f434826683aedc4c759bc437de62f3ae1c417b40230d3473d01b2a236e994e9e\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "storytold/craft-anything",
+      "previousStars": 44993,
+      "ids": [
+        "craft-anything"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 45078,
+      "canonicalRepository": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "checkedAt": "2026-11-28T15:56:58.955Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/storytold/craft-anything/stargazers",
+        "responseSha256": "6a6bcce7f623219d78651a7ce35fdca171b77b174e05d07dda9c2815d97fa2d1"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "supabase/agent-skills",
+      "previousStars": 3150,
+      "ids": [
+        "supabase-postgres-best-practices"
+      ],
+      "method": "github-rest",
+      "stars": 3150,
+      "canonicalRepository": "supabase/agent-skills",
+      "url": "https://api.github.com/repos/supabase/agent-skills",
+      "checkedAt": "2026-11-28T15:56:52.273Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-01-16T07:28:01Z",
+        "pushedAt": "2026-11-12T15:32:31Z",
+        "archived": false,
+        "etag": "W/\"0ef7fd23a0c27ecc8da879575d31a2704877b94df01ee130251acfbe6994e50e\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "sybil-solutions/inference-optimisation-skill",
+      "previousStars": 2902,
+      "ids": [
+        "inference-optimisation"
+      ],
+      "method": "github-rest",
+      "stars": 2906,
+      "canonicalRepository": "sybil-solutions/inference-optimisation-skill",
+      "url": "https://api.github.com/repos/sybil-solutions/inference-optimisation-skill",
+      "checkedAt": "2026-11-28T15:56:51.854Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-11-16T18:40:04Z",
+        "pushedAt": "2026-11-28T14:44:33Z",
+        "archived": false,
+        "etag": "W/\"7b7df2e228e1a761f0832b67a995170abd6643593cfa3f3e2dfa5bf0ebbf31a9\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "t3dotgg/tstack",
+      "previousStars": 4435,
+      "ids": [
+        "full-send",
+        "leaving-pr-comments"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 4436,
+      "canonicalRepository": "t3dotgg/tstack",
+      "url": "https://github.com/t3dotgg/tstack",
+      "checkedAt": "2026-11-28T15:56:53.795Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/t3dotgg/tstack/stargazers",
+        "responseSha256": "1cee47f5eda1272a8a168cb33275c4cc0e036b8fdaec7a7aff248321f1519131"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Tejashmakwana/motionmaxxing",
+      "previousStars": 1877,
+      "ids": [
+        "motionmaxxing"
+      ],
+      "method": "github-rest",
+      "stars": 1877,
+      "canonicalRepository": "Tejashmakwana/motionmaxxing",
+      "url": "https://api.github.com/repos/Tejashmakwana/motionmaxxing",
+      "checkedAt": "2026-11-28T15:56:50.782Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-06T18:18:49Z",
+        "pushedAt": "2026-10-06T18:20:43Z",
+        "archived": false,
+        "etag": "W/\"bcac41714566a059ccd2ebcce9438e8fe5e11fb67bff7ce0e8cf2a8b9a29c176\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "tt-a1i/archify",
+      "previousStars": 101144,
+      "ids": [
+        "archify"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 101170,
+      "canonicalRepository": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "checkedAt": "2026-11-28T15:57:00.352Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/tt-a1i/archify/stargazers",
+        "responseSha256": "55cc7ae9af57f1eaa742229a3e36cc1c2b92c3c9cd7c5dc288bc108249c775f5"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "vercel-labs/skills",
+      "previousStars": 41225,
+      "ids": [
+        "find-skills"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 41238,
+      "canonicalRepository": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "checkedAt": "2026-11-28T15:56:58.512Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/vercel-labs/skills/stargazers",
+        "responseSha256": "bc5c22f64390892ff7d6551230bdb2eb9e1be00d70e09b5e187a7343bf7fea5d"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "Vincentwei1021/anything2explainer",
+      "previousStars": 3699,
+      "ids": [
+        "anything2explainer"
+      ],
+      "method": "github-rest",
+      "stars": 3704,
+      "canonicalRepository": "Vincentwei1021/anything2explainer",
+      "url": "https://api.github.com/repos/Vincentwei1021/anything2explainer",
+      "checkedAt": "2026-11-28T15:56:52.627Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-09-08T17:19:54Z",
+        "pushedAt": "2026-11-25T10:01:20Z",
+        "archived": false,
+        "etag": "W/\"dc3436bf12e1525b3ec6d1fcff355f78a3d09feafd2df7cf2bea3acdd0282f7f\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "wheresryan22/anatomy",
+      "previousStars": 29591,
+      "ids": [
+        "anatomy"
+      ],
+      "method": "github-html-embedded-json",
+      "stars": 29614,
+      "canonicalRepository": "wheresryan22/anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "checkedAt": "2026-11-28T15:56:58.548Z",
+      "evidence": {
+        "field": "stargazerCount",
+        "stargazersPath": "/wheresryan22/anatomy/stargazers",
+        "responseSha256": "1a3243ec00f3cf233c45e464563636e8f04f286cff54aa66c41b321398c94b77"
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "ythx-101/live-panel-skill",
+      "previousStars": 883,
+      "ids": [
+        "live-panel"
+      ],
+      "method": "github-rest",
+      "stars": 883,
+      "canonicalRepository": "ythx-101/live-panel-skill",
+      "url": "https://api.github.com/repos/ythx-101/live-panel-skill",
+      "checkedAt": "2026-11-28T15:56:49.359Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-03T16:53:36Z",
+        "pushedAt": "2026-11-12T18:52:35Z",
+        "archived": false,
+        "etag": "W/\"87b1d13539e2c30dbaef41829c8edd23c5eb10bfcaa54883d2c82b33fdd9eb6d\""
+      },
+      "status": "verified",
+      "remove": true
+    },
+    {
+      "repository": "zhuyansen/new-term-radar",
+      "previousStars": 2244,
+      "ids": [
+        "new-term-radar"
+      ],
+      "method": "github-rest",
+      "stars": 2245,
+      "canonicalRepository": "zhuyansen/new-term-radar",
+      "url": "https://api.github.com/repos/zhuyansen/new-term-radar",
+      "checkedAt": "2026-11-28T15:56:51.149Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-12T07:11:01Z",
+        "pushedAt": "2026-11-26T09:50:42Z",
+        "archived": false,
+        "etag": "W/\"bbb8cd3b33d039f34ad0c4318a24125d3201474ddd0bc3e9b1f75676b6f93c7a\""
+      },
+      "status": "verified",
+      "remove": false
+    },
+    {
+      "repository": "ZWD11/house-plan-designer",
+      "previousStars": 873,
+      "ids": [
+        "house-plan-designer"
+      ],
+      "method": "github-rest",
+      "stars": 875,
+      "canonicalRepository": "ZWD11/house-plan-designer",
+      "url": "https://api.github.com/repos/ZWD11/house-plan-designer",
+      "checkedAt": "2026-11-28T15:56:49.000Z",
+      "evidence": {
+        "field": "stargazers_count",
+        "createdAt": "2026-10-06T16:02:38Z",
+        "pushedAt": "2026-11-13T10:03:57Z",
+        "archived": false,
+        "etag": "W/\"ee4ac3bbbfa11497cda96b558e6aa9d70f18befbc9bf1f116273ac3f1937281c\""
+      },
+      "status": "verified",
+      "remove": true
+    }
+  ],
+  "action": "Delete all active skill entries whose source repository has fewer than 1000 stars. Exactly 1000 remains eligible.",
+  "scope": "Content repository only; no third-party code, dependencies, account actions or application code executed.",
+  "beforeCount": 89,
+  "removedCount": 12,
+  "afterCount": 77,
+  "removed": [
+    {
+      "id": "antialgorithm",
+      "repository": "mankidev/antialgorithm",
+      "stars": 936,
+      "evidence": "https://api.github.com/repos/mankidev/antialgorithm"
+    },
+    {
+      "id": "better-design",
+      "repository": "Moddingflow/better-design",
+      "stars": 104,
+      "evidence": "https://api.github.com/repos/Moddingflow/better-design"
+    },
+    {
+      "id": "brand-voice",
+      "repository": "boringmarketer/boring-marketing-skills",
+      "stars": 893,
+      "evidence": "https://api.github.com/repos/boringmarketer/boring-marketing-skills"
+    },
+    {
+      "id": "convert-site",
+      "repository": "ethanplusai/astro-conversion-kit",
+      "stars": 140,
+      "evidence": "https://api.github.com/repos/ethanplusai/astro-conversion-kit"
+    },
+    {
+      "id": "cook",
+      "repository": "Leonxlnx/cook",
+      "stars": 872,
+      "evidence": "https://api.github.com/repos/Leonxlnx/cook"
+    },
+    {
+      "id": "document-app",
+      "repository": "phuryn/product-engineering",
+      "stars": 826,
+      "evidence": "https://api.github.com/repos/phuryn/product-engineering"
+    },
+    {
+      "id": "e2e-red-triage",
+      "repository": "sno-ai/sno-station-skills",
+      "stars": 874,
+      "evidence": "https://api.github.com/repos/sno-ai/sno-station-skills"
+    },
+    {
+      "id": "house-plan-designer",
+      "repository": "ZWD11/house-plan-designer",
+      "stars": 875,
+      "evidence": "https://api.github.com/repos/ZWD11/house-plan-designer"
+    },
+    {
+      "id": "live-panel",
+      "repository": "ythx-101/live-panel-skill",
+      "stars": 883,
+      "evidence": "https://api.github.com/repos/ythx-101/live-panel-skill"
+    },
+    {
+      "id": "positioning-angles",
+      "repository": "boringmarketer/boring-marketing-skills",
+      "stars": 893,
+      "evidence": "https://api.github.com/repos/boringmarketer/boring-marketing-skills"
+    },
+    {
+      "id": "prisma-client-api",
+      "repository": "prisma/skills",
+      "stars": 80,
+      "evidence": "https://api.github.com/repos/prisma/skills"
+    },
+    {
+      "id": "ste",
+      "repository": "dualface/ste-zh",
+      "stars": 919,
+      "evidence": "https://api.github.com/repos/dualface/ste-zh"
+    }
+  ],
+  "verification": {
+    "baselineFileHashesVerified": 3952,
+    "unchangedRetainedFiles": 3616,
+    "retainedSourceCommitsUnchanged": true,
+    "retainedApprovalStatesUnchanged": true,
+    "backedUpRemovedFiles": [
+      {
+        "id": "antialgorithm",
+        "fileCount": 13,
+        "sha256": "a7ca44cce63519051b685201896bef41d4934c5896f84fdbfe9bda1e38b7aa80"
+      },
+      {
+        "id": "better-design",
+        "fileCount": 53,
+        "sha256": "45876d69081c06bdc0d702b242063d5a8f6a7a23f8ddb68c7b9bc5b49849a935"
+      },
+      {
+        "id": "brand-voice",
+        "fileCount": 8,
+        "sha256": "c0f988e7ebddd776fefce13edafaf1e266830a0a5b8edb3bcd44afe3ce7d96e2"
+      },
+      {
+        "id": "convert-site",
+        "fileCount": 58,
+        "sha256": "bba82838829978a03261eec6e5d4022ae460384033d80687a6134364166a2d2f"
+      },
+      {
+        "id": "cook",
+        "fileCount": 15,
+        "sha256": "5a5471fc2dbf2a1c43991f30a1cc975dbb62ea666742bc5f429c39b6547c3745"
+      },
+      {
+        "id": "document-app",
+        "fileCount": 6,
+        "sha256": "3e69260807838c604db2036e98f76a48cc5b86cbef09c1588433a62006a95618"
+      },
+      {
+        "id": "e2e-red-triage",
+        "fileCount": 8,
+        "sha256": "67891b74a45379a3395cf30ffbf4d4bb4880faa2ec6835e98c4f00ba1d12043b"
+      },
+      {
+        "id": "house-plan-designer",
+        "fileCount": 105,
+        "sha256": "b3f144abd5d91a06254637b3c758158ad5aa8f5bafab318405100f9b3ebc6503"
+      },
+      {
+        "id": "live-panel",
+        "fileCount": 65,
+        "sha256": "023e1d01a391c231a8c5eb0437cb4290f557ecce31f9777458eeff02a09cc4c7"
+      },
+      {
+        "id": "positioning-angles",
+        "fileCount": 12,
+        "sha256": "312cdca262742d6d982e236c7dfd39b47967b3a11331814ac03efeb98145a389"
+      },
+      {
+        "id": "prisma-client-api",
+        "fileCount": 6,
+        "sha256": "c81a6d752e865e2689e3011e14e8fe2bfdc6357978b222bfb2cba5198778c0c3"
+      },
+      {
+        "id": "ste",
+        "fileCount": 11,
+        "sha256": "ea0eac1ff0e3ccbf5569f32e94ac9c72a41df1413c5d644248fcad56a6f6abca"
+      }
+    ],
+    "idempotence": "passed",
+    "catalogProblems": 0,
+    "readmeRows": 10,
+    "rollback": {
+      "passed": true,
+      "method": "Restored complete before.bundle into an independent checkout; exact Git tree matched baseline and all 89 original entries were present",
+      "tree": "5d4547c5fae412244f3a6dc3cc7f3073588dbbd4"
+    },
+    "repositoryTests": {
+      "passed": 24,
+      "failed": 0
+    },
+    "gitReleaseBytes": {
+      "passed": true,
+      "stagedSkillFiles": 3616,
+      "retainedExecutableModes": "unchanged from baseline",
+      "removedDirectoriesAbsent": true
+    },
+    "runtime": "NOT_RUN"
+  },
+  "rollback": "Revert the resulting removal commit; full baseline bundle and exact removed directories are also retained outside the repo. Do not reset or force-push shared history."
+}
