@@ -1,9 +1,9 @@
 {
   "repository": "google/elephant-goldfish-model",
-  "stars": 24534,
+  "stars": 24709,
   "createdAt": "2026-09-13T16:31:06Z",
-  "pushedAt": "2026-12-02T09:34:20Z",
-  "statsCheckedAt": "2026-12-02",
+  "pushedAt": "2026-12-03T16:11:07Z",
+  "statsCheckedAt": "2026-12-03",
   "license": "Apache-2.0",
   "commit": "270b10326bf366d823bc76fd662cf83808d5781e",
   "path": "skills/egm-draft",
