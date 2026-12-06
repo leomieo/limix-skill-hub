@@ -1,9 +1,9 @@
 {
   "repository": "Claude-Guardian/Claude-Guardian",
-  "stars": 2435,
+  "stars": 2460,
   "createdAt": "2026-10-15T06:09:53Z",
   "pushedAt": "2026-12-04T06:37:29Z",
-  "statsCheckedAt": "2026-12-05",
+  "statsCheckedAt": "2026-12-06",
   "license": "GPL-3.0",
   "commit": "ec53265c84131e26b7097498a5fe0680fdeffed7",
   "path": "skills/claude-guardian",
