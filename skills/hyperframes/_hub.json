@@ -1,8 +1,8 @@
 {
   "repository": "heygen-com/hyperframes",
-  "stars": 97226,
+  "stars": 97625,
   "createdAt": "2026-03-10T01:51:06Z",
-  "pushedAt": "2026-12-08T06:32:22Z",
+  "pushedAt": "2026-12-09T04:22:22Z",
   "license": "Apache-2.0",
   "commit": "d208281091b1c00db1724a2ee3db0055955eb41b",
   "path": "skills/hyperframes",
@@ -11,6 +11,6 @@
   "originalCoreVerified": true,
   "coreOrigin": "upstream",
   "version": "d208281091b1",
-  "statsCheckedAt": "2026-12-08",
+  "statsCheckedAt": "2026-12-09",
   "last_checked": "2026-11-13T13:49:51.563Z"
 }

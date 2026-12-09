@@ -1,10 +1,10 @@
 {
   "repository": "EL4CTEO/blender-skills",
   "license": "MIT",
-  "stars": 5210,
+  "stars": 5305,
   "createdAt": "2026-10-14T19:08:14Z",
   "pushedAt": "2026-12-07T19:00:09Z",
-  "statsCheckedAt": "2026-12-08",
+  "statsCheckedAt": "2026-12-09",
   "coreOrigin": "upstream",
   "commit": "b1b21dfb73bc40b874ebf2aa12645931bfed3523",
   "path": "skills/blender-core",
