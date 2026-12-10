@@ -1,9 +1,9 @@
 {
   "repository": "mvanhorn/last30days-skill",
-  "stars": 82472,
+  "stars": 82981,
   "createdAt": "2026-01-23T20:37:37Z",
-  "pushedAt": "2026-12-08T06:29:35Z",
-  "statsCheckedAt": "2026-12-09",
+  "pushedAt": "2026-12-10T06:36:18Z",
+  "statsCheckedAt": "2026-12-10",
   "license": "MIT",
   "commit": "ed7ec6752b766ea3eb62239b374900764e9b5453",
   "path": "skills/last30days",
