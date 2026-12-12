@@ -1,9 +1,9 @@
 {
   "repository": "vercel-labs/skills",
-  "stars": 43193,
+  "stars": 43300,
   "createdAt": "2026-01-14T21:31:18Z",
   "pushedAt": "2026-12-11T04:30:39Z",
-  "statsCheckedAt": "2026-12-11",
+  "statsCheckedAt": "2026-12-12",
   "license": "MIT",
   "commit": "b716f9dc2ba36b6aa8f0080615e5a3a6caeac63b",
   "path": "skills/find-skills",
