@@ -1,6 +1,6 @@
 {
   "repository": "mrdoob/three.js",
-  "stars": 122556,
+  "stars": 122682,
   "createdAt": "2010-03-23T18:58:01Z",
   "pushedAt": "2026-12-24T18:37:19Z",
   "license": "MIT",
@@ -11,6 +11,6 @@
   "originalCoreVerified": false,
   "coreOrigin": "hub-authored-adapter",
   "version": "acf77e4c7ea4",
-  "statsCheckedAt": "2026-12-24",
+  "statsCheckedAt": "2026-12-25",
   "last_checked": "2026-11-13T13:49:51.591Z"
 }
