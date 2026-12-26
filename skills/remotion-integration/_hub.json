@@ -1,6 +1,6 @@
 {
   "repository": "remotion-dev/remotion",
-  "stars": 81524,
+  "stars": 81722,
   "createdAt": "2020-06-23T19:49:10Z",
   "pushedAt": "2026-12-25T19:00:30Z",
   "license": "LicenseRef-Remotion",
@@ -11,6 +11,6 @@
   "originalCoreVerified": false,
   "coreOrigin": "source-linked",
   "version": "bc7b1c442152",
-  "statsCheckedAt": "2026-12-25",
+  "statsCheckedAt": "2026-12-26",
   "last_checked": "2026-11-13T13:49:51.581Z"
 }

@@ -1,10 +1,10 @@
 {
   "repository": "nanaism/yomiyasu",
   "license": "MIT",
-  "stars": 3881,
+  "stars": 3900,
   "createdAt": "2026-09-30T11:49:32Z",
   "pushedAt": "2026-12-24T09:04:13Z",
-  "statsCheckedAt": "2026-12-25",
+  "statsCheckedAt": "2026-12-26",
   "coreOrigin": "upstream",
   "commit": "db78b9bc5e868549b517a037df7a4d1c93edac23",
   "path": "skills/yomiyasu",

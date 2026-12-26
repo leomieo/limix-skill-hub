@@ -1,8 +1,8 @@
 {
   "repository": "FFmpeg/FFmpeg",
-  "stars": 70464,
+  "stars": 70638,
   "createdAt": "2011-04-14T14:12:38Z",
-  "pushedAt": "2026-12-25T22:29:50Z",
+  "pushedAt": "2026-12-26T21:07:54Z",
   "license": "LGPL-2.1-or-later",
   "commit": "88c46fce27e311c73772d9b83db4047dd83b1294",
   "path": null,
@@ -11,6 +11,6 @@
   "originalCoreVerified": false,
   "coreOrigin": "hub-authored-adapter",
   "version": "88c46fce27e3",
-  "statsCheckedAt": "2026-12-25",
+  "statsCheckedAt": "2026-12-26",
   "last_checked": "2026-11-13T13:49:51.612Z"
 }
