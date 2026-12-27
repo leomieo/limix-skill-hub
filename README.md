@@ -28,3 +28,8 @@ Core và script giữ tiếng Anh; hướng dẫn Việt nằm riêng trong từ
 [Hướng dẫn bảo trì](docs/hybrid-maintenance.md) · [Kiểm chứng](migration-reports/hybrid-verification.json)
 
 [Khai báo tool/framework/module](docs/skill-requirements.md): manifest và catalog có bằng chứng nguồn, tách dependency khai báo với gợi ý và file thiếu trong gói. Đây là kiểm tra tĩnh; chưa kiểm tra phần mềm trên máy đích.
+
+
+## Curated catalog (2026-12-28)
+
+16 reviewed, distinct skills remain. Retired overlapping, niche, or quarantined entries are removed from the active registry and source directories; discovery skips their IDs until explicitly reviewed again. Already installed user copies are not removed.

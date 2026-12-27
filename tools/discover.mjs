@@ -17,6 +17,7 @@ const token = process.env.GITHUB_TOKEN ?? "";
 
 const readJson = async (file, fallback) => { try { return JSON.parse(await readFile(file, "utf8")); } catch { return fallback; } };
 const sources = await readJson(path.join(root, "discovery/sources.json"), {});
+const retiredSkillIds = new Set((await readJson(path.join(root, "discovery/retired-skills.json"), { ids: [] })).ids);
 const limits = { max_repos_per_run: 60, max_skills_per_repo: 40, max_new_skills_per_run: 120, min_stars: 0, pushed_within_months: 24, ...sources.limits };
 const checkpointFile = path.join(root, "discovery/checkpoint.json");
 const checkpoint = await readJson(checkpointFile, { repos: {} });
@@ -80,6 +81,8 @@ async function processRepo(repo) {
     const parsed = parseSkillMd(text);
     if ("error" in parsed || !isSkillName(parsed.name)) { stats.rejected += 1; continue; }
     const id = parsed.name;
+    // Do not resurrect skills deliberately removed by the curator. Remove an ID from the list only after review.
+    if (retiredSkillIds.has(id)) { stats.skipped += 1; continue; }
     // Hybrid updates must use the migration/review pipeline, which retains snapshots and the Vietnamese layer.
     const hybrid = await readJson(path.join(root, 'skills', id, 'manifest.json'), null);
     if (hybrid) { console.log(`Hybrid update requires curation: ${id} at ${sha}`); continue; }

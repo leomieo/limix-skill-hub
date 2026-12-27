@@ -81,6 +81,7 @@ async function entryFor(area, id) {
   };
 }
 
+const retiredSkillIds = new Set((await readJson(path.join(root, "discovery/retired-skills.json"), { ids: [] })).ids);
 const catalog = [];
 const problems = [];
 for (const area of ["skills", "quarantine"]) {
@@ -88,6 +89,7 @@ for (const area of ["skills", "quarantine"]) {
   let ids = [];
   try { ids = (await readdir(dir, { withFileTypes: true })).filter((d) => d.isDirectory() && !d.name.startsWith(".")).map((d) => d.name); } catch { /* empty */ }
   for (const id of ids.sort()) {
+    if (retiredSkillIds.has(id)) continue;
     try {
       const entry = await entryFor(area, id);
       if (entry.error) problems.push({ area, id, error: entry.error }); else catalog.push(entry);
